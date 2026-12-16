@@ -16,6 +16,7 @@ function readRecipeForm(formData: FormData) {
     ingredients: String(formData.get("ingredients")).trim(),
   };
 }
+
 export async function createRecipe(formData: FormData) {
   const recipes = await db
     .insert(recipesTable)
